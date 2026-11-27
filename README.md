@@ -1,75 +1,20 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://segmio.com/logo-dark.svg">
-  <img src="https://segmio.com/logo.svg" alt="Segmio" height="40">
-</picture>
+Hi, I'm Diana. Co-founder, builder, world traveler.
 
-# Diana Neculai
+I'm one of the two co-founders of [Dockazor](https://github.com/dockazor) and [Segmio](https://github.com/Segmio). I started in 2010, when I walked into Romania's first Startup Weekend as a university student and walked out with a winning startup. Not every company since then worked.
 
-**Co-founder [@Segmio](https://github.com/Segmio) · Building since 2010 · Bucharest, Romania**
+## Now
 
-[![Twitter](https://img.shields.io/badge/@diananeculai-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/diananeculai)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diananeculai)
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://diananeculai.medium.com)
-[![Product Hunt](https://img.shields.io/badge/Product%20Hunt-DA552F?style=flat-square&logo=producthunt&logoColor=white)](https://www.producthunt.com/@diana_neculai)
+- **[Dockazor](https://www.dockazor.com)** is a Mac app for running coding agents in parallel, one git worktree each. Stefan and I made it to build our own products, and we work in it every day.
+- **[Segmio](https://segmio.com)** is net worth tracking and financial projections with scenario discovery. Third generation, building now.
+- **[FinancialAha](https://financialaha.com)** is a set of financial planning spreadsheet templates used in 55+ countries. Bootstrapped, no external funding.
 
----
+## Before
 
-## What I'm building
+- **[Froala](https://froala.com)**, a rich text editor used by 6,000+ customers in 110 countries. Acquired by Idera in 2018.
+- **WriteNext**, a writing habit tool built during the 2020 lockdown. Acquired the same year.
+- **Eventriffic** and **IXAPI**, my first two startups. Eventriffic won Romania's first Startup Weekend; IXAPI we built and shut down.
+- **Google Summer of Code**, as a student on the Joomla Framework in 2012 and as a mentor in 2013.
 
-**[Segmio](https://segmio.com)** — AI-native net worth tracking and financial projection app with scenario discovery. Third generation. Building now.
+Away from the keyboard I have visited 57 countries on all 7 continents, Antarctica included, and I write about them at [Travelfoss](https://travelfoss.com).
 
-**[FinancialAha](https://financialaha.com)** — Financial planning spreadsheet templates used in 55+ countries. Fully bootstrapped, no external funding.
-
-**[Travelfoss](https://travelfoss.com)** — Co-founded a travel blog born from visiting 51 countries across all 7 continents, including Antarctica. Active since 2021.
-
----
-
-## Previously
-
-**[Froala](https://froala.com)** — Co-founded a WYSIWYG rich text editor used by 6,000+ customers across 110 countries, including Apple, IBM, Samsung, Amazon and Adobe. Acquired by [Idera](https://www.ideracorp.com) in 2018.
-
-**WriteNext** — A writing habit tool built during the COVID-19 lockdown. Acquired in October 2020.
-
-**IXAPI (2012–2013)** — Co-founded an API-centric application development platform with drag-and-drop database design. Built and shut down.
-
-**Eventriffic (2010–2011)** — Co-founded a real-time event feedback platform at Romania's first Startup Weekend. Winner at Startup Weekend Romania (2010), Company of the Year 2011 by Junior Achievement Romania, and 3rd place at the Europe Enterprise Challenge 2011 in Madrid.
-
-**Freelancer (2010–2014)** — Full-stack development across Ruby on Rails, PHP, C#, PostgreSQL, JavaScript, HTML and CSS.
-
----
-
-## Education
-
-**University POLITEHNICA of Bucharest** — Bachelor's degree, Computer Science (2009–2013). Graduated with 10.
-
-### Open Source
-
-**Google Summer of Code 2012** — Selected as a student developer for the Joomla Framework. Led the Social Package project, adding Facebook, Twitter, LinkedIn and Google+ integrations to Joomla. Ranked 4th among top contributors. Awarded First Prize by ROSEdu for outstanding contributions to Joomla.
-
-**Google Summer of Code 2013** — Returned as a mentor for the Cloud Storage APIs project, adding support for Amazon S3, Google Cloud Storage, Rackspace Cloud Files and Dropbox.
-
-[![Arctic Code Vault Contributor](https://img.shields.io/badge/Arctic%20Code%20Vault-Contributor-blue?style=flat-square&logo=github)](https://archiveprogram.github.com)
-
-
----
-
-## Writing
-
-I write about travel, building startups, bootstrapping, and launching products.
-
-- [How to get up to 3500+ GitHub stars in one week](https://diananeculai.medium.com)
-- [Freestyle Marketing: the power to inspire and build relationships](https://diananeculai.medium.com)
-- [How I got into the startups' world](https://diananeculai.medium.com/how-i-got-into-the-startups-world-ab2f8909f766)
-
----
-
-## Around the web
-
-- 🌐 [segmio.com](https://segmio.com)
-- ✍️ [diananeculai.medium.com](https://diananeculai.medium.com)
-- 🏆 [Product Hunt](https://www.producthunt.com/@diana_neculai)
-- 💼 [LinkedIn](https://www.linkedin.com/in/diananeculai)
-- 🐦 [X / Twitter](https://x.com/diananeculai)
-- 📊 [Crunchbase](https://www.crunchbase.com/person/diana-neculai)
-
-<!-- Last updated: April 2026 --> 
+[Writing](https://diananeculai.medium.com) · [X](https://x.com/diananeculai) · [LinkedIn](https://www.linkedin.com/in/diananeculai) · [Product Hunt](https://www.producthunt.com/@diana_neculai)
