@@ -1,6 +1,6 @@
 Hi, I'm Diana. Co-founder, builder, world traveler.
 
-I'm one of the two co-founders of [Dockazor](https://github.com/dockazor) and [Segmio](https://github.com/Segmio). I started in 2010, when I walked into Romania's first Startup Weekend as a university student and walked out with a winning startup. Not every company since then worked.
+I'm one of the two co-founders of [Dockazor](https://github.com/dockazor) and [Segmio](https://github.com/Segmio). I started in 2010, when I walked into Romania's first Startup Weekend as a university student and walked out with a winning startup. Not every startup since then worked.
 
 ## Now
 
