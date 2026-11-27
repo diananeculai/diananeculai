@@ -4,9 +4,9 @@ I'm one of the two co-founders of [Dockazor](https://github.com/dockazor) and [S
 
 ## Now
 
-- **[Dockazor](https://www.dockazor.com)** is a Mac app for running coding agents in parallel, one git worktree each. Stefan and I made it to build our own products, and we work in it every day.
+- **[Dockazor](https://www.dockazor.com)** is a Mac app for running coding agents in parallel, one git worktree each. [Stefan](https://github.com/stefanneculai) and I made it to build our own products, and we work in it every day.
 - **[Segmio](https://segmio.com)** is net worth tracking and financial projections with scenario discovery. Third generation, building now.
-- **[FinancialAha](https://financialaha.com)** is a set of financial planning spreadsheet templates used in 55+ countries. Bootstrapped, no external funding.
+- **[FinancialAha](https://financialaha.com)** is a set of financial planning spreadsheet templates used in 65+ countries. Bootstrapped, no external funding.
 
 ## Before
 
